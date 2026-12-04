@@ -342,21 +342,6 @@ The database stores and manages:
 - Gain practical experience in collaborative software development.
 
 ---
-
-## 🎬 Project Demonstration
-
-A video demonstration of the Railway Ticket Reservation System is available below.
-
-▶️ **[Watch Project Demonstration on YouTube](YOUR_YOUTUBE_VIDEO_URL)**
-
----
-
-## 🔗 GitHub Repository
-
-**[Railway Ticket Reservation System – View Source Code](YOUR_REPOSITORY_URL)**
-
----
-
 ## 👥 Project Team
 
 | No. | Team Member | CMS ID |
